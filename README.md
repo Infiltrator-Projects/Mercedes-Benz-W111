@@ -14,8 +14,8 @@ The 220 SE Coupé and Cabriolet followed in 1961. Their restrained rear wings an
 
 ## Installation
 
-1. [Download 900000111.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W111/raw/refs/heads/main/production/900000111.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000111.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W111/raw/refs/heads/main/production/900000111.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000111/workshopconfig.ini`.
 
 ## Vehicles
