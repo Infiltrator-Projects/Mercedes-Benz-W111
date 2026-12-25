@@ -1,0 +1,555 @@
+{
+  "id": "900000111",
+  "repo": "Mercedes-Benz-W111",
+  "pack": "W111",
+  "series": 111,
+  "brand": "MB",
+  "mark": "W111",
+  "title": "Mercedes-Benz W111 — 220 to 280 SE 3.5",
+  "note": "Mercedes-Benz W111 — 220 to 280 SE 3.5 covers 12 configurations with in-game availability spanning 1959–1971. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W111 — 220 to 280 SE 3.5 covers 12 configurations with in-game availability spanning 1959–1971. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "w111_220": {
+      "name": "Mercedes-Benz 220 (W111)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 (W111)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 70",
+        "$MOVEMENT_EMPTY_WEIGHT 1.340",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1959 1965",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4145 0.239 -2.4180",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        23.95,
+        61.903,
+        107.883,
+        160.0
+      ]
+    },
+    "w111_220s": {
+      "name": "Mercedes-Benz 220 S (W111)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 S (W111)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 165",
+        "$MOVEMENT_POWER_KW 81",
+        "$MOVEMENT_EMPTY_WEIGHT 1.400",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1959 1965",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4145 0.239 -2.4180",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 165,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        24.698,
+        63.837,
+        111.255,
+        165.0
+      ]
+    },
+    "w111_220se": {
+      "name": "Mercedes-Benz 220 SE (W111)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 SE (W111)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.410",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1959 1965",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4145 0.239 -2.4180",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        25.446,
+        65.772,
+        114.626,
+        170.0
+      ]
+    },
+    "w111_220se_coupe": {
+      "name": "Mercedes-Benz 220 SE (W111) - Coupé",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 SE (W111) - Coupé\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.430",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1965",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4260 0.239 -2.4205",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        25.446,
+        65.772,
+        114.626,
+        170.0
+      ]
+    },
+    "w111_220se_cabriolet": {
+      "name": "Mercedes-Benz 220 SE (W111) - Cabriolet",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 SE (W111) - Cabriolet\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.495",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1965",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4260 0.239 -2.4205",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        25.446,
+        65.772,
+        114.626,
+        170.0
+      ]
+    },
+    "w111_230s": {
+      "name": "Mercedes-Benz 230 S (W111)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 230 S (W111)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.410",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1965 1968",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4145 0.239 -2.4180",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 175,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        26.195,
+        67.706,
+        117.997,
+        175.0
+      ]
+    },
+    "w111_250se_coupe": {
+      "name": "Mercedes-Benz 250 SE (W111) - Coupé",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 250 SE (W111) - Coupé\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.480",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1965 1967",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4260 0.239 -2.4205",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        28.44,
+        73.509,
+        128.111,
+        190.0
+      ]
+    },
+    "w111_250se_cabriolet": {
+      "name": "Mercedes-Benz 250 SE (W111) - Cabriolet",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 250 SE (W111) - Cabriolet\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.545",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1965 1967",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4260 0.239 -2.4205",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        28.44,
+        73.509,
+        128.111,
+        190.0
+      ]
+    },
+    "w111_280se_coupe": {
+      "name": "Mercedes-Benz 280 SE (W111) - Coupé",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 280 SE (W111) - Coupé\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 118",
+        "$MOVEMENT_EMPTY_WEIGHT 1.510",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1967 1971",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4260 0.239 -2.4205",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        28.44,
+        73.509,
+        128.111,
+        190.0
+      ]
+    },
+    "w111_280se_cabriolet": {
+      "name": "Mercedes-Benz 280 SE (W111) - Cabriolet",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 280 SE (W111) - Cabriolet\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 118",
+        "$MOVEMENT_EMPTY_WEIGHT 1.575",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1967 1971",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4260 0.239 -2.4205",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        28.44,
+        73.509,
+        128.111,
+        190.0
+      ]
+    },
+    "w111_280se3_5_coupe": {
+      "name": "Mercedes-Benz 280 SE 3.5 (W111) - Coupé",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 280 SE 3.5 (W111) - Coupé\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 147",
+        "$MOVEMENT_EMPTY_WEIGHT 1.570",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1969 1971",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.426 0.239 -2.433",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        31.434,
+        81.247,
+        141.597,
+        210.0
+      ]
+    },
+    "w111_280se3_5_cabriolet": {
+      "name": "Mercedes-Benz 280 SE 3.5 (W111) - Cabriolet",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 280 SE 3.5 (W111) - Cabriolet\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 147",
+        "$MOVEMENT_EMPTY_WEIGHT 1.635",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1969 1971",
+        "$COUNTRY 39005",
+        "$PARTICLE_MOVEMENT vehicle_medium -0.4260 0.239 -2.4330",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        31.434,
+        81.247,
+        141.597,
+        210.0
+      ]
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "7": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "8": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "9": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "10": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "11": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}
