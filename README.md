@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W111 — 220 to 280 SE 3.5](previewimage.png)
 
+## History
+
+The six-cylinder 220, 220 S and 220 SE appeared in 1959 with small fins marking the rear corners of the body. Mercedes-Benz described them as sight lines to help the driver judge the end of the car. Beneath the familiar *Heckflosse* silhouette lay a more consequential change.
+
+The **W111** put Béla Barényi’s ideas about crash protection into series production. The centre of the body formed a strong passenger cell. Structures ahead of and behind it were designed to deform in a collision, absorbing energy before it reached the occupants.
+
+The 220 SE Coupé and Cabriolet followed in 1961. Their restrained rear wings and low waistlines gave the two-door cars a character of their own. They remained in production through several engine changes, culminating in the 280 SE 3.5 of 1969. Its V8 and lower, wider radiator grille distinguished the final cars, built until 1971.
+
 ## Installation
 
 1. [Download 900000111.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W111/raw/refs/heads/main/production/900000111.zip).
